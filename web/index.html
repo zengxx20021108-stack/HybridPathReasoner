@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HybridPathReasoner · 知识图谱多跳推理演示</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>HybridPathReasoner <span>知识图谱多跳推理 · 混合路径搜索</span></h1>
+    <div class="badge" id="health">服务连接中…</div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card">
+    <div class="card-title">1 · 选择测试问句</div>
+    <div class="row">
+      <label class="seg"><input type="radio" name="kind" value="answerable" checked> 可解样本</label>
+      <label class="seg"><input type="radio" name="kind" value="unanswerable"> 证据缺失样本（幻觉测试）</label>
+      <select id="sample"></select>
+      <button id="run">运行推理</button>
+    </div>
+    <div id="question" class="question">正在加载样本…</div>
+  </section>
+
+  <section class="card">
+    <div class="card-title">2 · 推理结果</div>
+    <div class="grid">
+      <div class="kv"><label>预测答案</label><b id="answer">—</b></div>
+      <div class="kv"><label>判定</label><b id="verdict">—</b></div>
+      <div class="kv"><label>置信度</label><b id="conf">—</b></div>
+      <div class="kv"><label>对比证据比</label><b id="ratio">—</b></div>
+      <div class="kv"><label>扩展节点</label><b id="exp">—</b></div>
+      <div class="kv"><label>耗时</label><b id="time">—</b></div>
+    </div>
+    <div class="sub">推理路径</div>
+    <div id="path" class="path">—</div>
+    <div class="sub">证据校验 · <span id="reason">—</span></div>
+    <div class="two">
+      <div><div class="sub2">支持证据路径</div><div id="support" class="paths">—</div></div>
+      <div><div class="sub2">对比（困难负例）路径</div><div id="contrast" class="paths">—</div></div>
+    </div>
+    <div class="sub">标注答案（仅演示对照，推理过程不读取）</div>
+    <div id="gold" class="gold">—</div>
+  </section>
+
+  <section class="card">
+    <div class="card-title">3 · 测试集主结果（results/main_results.json）</div>
+    <div class="table-wrap"><table id="metrics"><thead><tr>
+      <th>方法</th><th>Hit@1</th><th>作答精确率</th><th>幻觉率</th><th>正确拒答率</th><th>可靠准确率</th><th>平均扩展</th>
+    </tr></thead><tbody></tbody></table></div>
+    <p class="note">幻觉率 = 证据缺失样本中仍强行作答的比例；可靠准确率 = (答对 + 正确拒答) / 全部样本。</p>
+  </section>
+</main>
+<footer class="wrap">《人工智能》期末课程论文 · 主线 A 方法型 · 全部计算在本地完成，无需外部 API</footer>
+<script src="app.js"></script>
+</body>
+</html>

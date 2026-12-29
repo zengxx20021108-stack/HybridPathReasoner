@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-size="16" font-family="sans-serif" fill="#222">Hit@1 对比（%）</text>
+<text x="20" y="73" font-size="12" font-family="sans-serif" fill="#333">Greedy</text>
+<rect x="230" y="61" width="324" height="18" fill="#2f6fb1" rx="3"/>
+<text x="564" y="75" font-size="12" font-family="sans-serif" fill="#333">37.2%</text>
+<text x="20" y="107" font-size="12" font-family="sans-serif" fill="#333">Beam</text>
+<rect x="230" y="95" width="349" height="18" fill="#2f6fb1" rx="3"/>
+<text x="589" y="109" font-size="12" font-family="sans-serif" fill="#333">40.1%</text>
+<text x="20" y="141" font-size="12" font-family="sans-serif" fill="#333">A*</text>
+<rect x="230" y="129" width="400" height="18" fill="#2f6fb1" rx="3"/>
+<text x="640" y="143" font-size="12" font-family="sans-serif" fill="#333">45.9%</text>
+<text x="20" y="175" font-size="12" font-family="sans-serif" fill="#333">MCTS</text>
+<rect x="230" y="163" width="248" height="18" fill="#2f6fb1" rx="3"/>
+<text x="488" y="177" font-size="12" font-family="sans-serif" fill="#333">28.5%</text>
+<text x="20" y="209" font-size="12" font-family="sans-serif" fill="#333">Ours (完整框架)</text>
+<rect x="230" y="197" width="351" height="18" fill="#2f6fb1" rx="3"/>
+<text x="591" y="211" font-size="12" font-family="sans-serif" fill="#333">40.4%</text>
+<text x="20" y="243" font-size="12" font-family="sans-serif" fill="#333">Ours w/o 遗传优化</text>
+<rect x="230" y="231" width="78" height="18" fill="#2f6fb1" rx="3"/>
+<text x="318" y="245" font-size="12" font-family="sans-serif" fill="#333">9.0%</text>
+<text x="20" y="277" font-size="12" font-family="sans-serif" fill="#333">Ours w/o 语义引导</text>
+<rect x="230" y="265" width="65" height="18" fill="#2f6fb1" rx="3"/>
+<text x="305" y="279" font-size="12" font-family="sans-serif" fill="#333">7.6%</text>
+<text x="20" y="311" font-size="12" font-family="sans-serif" fill="#333">Ours w/o 特征校准</text>
+<rect x="230" y="299" width="179" height="18" fill="#2f6fb1" rx="3"/>
+<text x="419" y="313" font-size="12" font-family="sans-serif" fill="#333">20.6%</text>
+<text x="20" y="345" font-size="12" font-family="sans-serif" fill="#333">Ours w/o 对比检索</text>
+<rect x="230" y="333" width="351" height="18" fill="#2f6fb1" rx="3"/>
+<text x="591" y="347" font-size="12" font-family="sans-serif" fill="#333">40.4%</text>
+<text x="20" y="379" font-size="12" font-family="sans-serif" fill="#333">Ours w/o MCTS</text>
+<rect x="230" y="367" width="326" height="18" fill="#2f6fb1" rx="3"/>
+<text x="566" y="381" font-size="12" font-family="sans-serif" fill="#333">37.5%</text>
+</svg>

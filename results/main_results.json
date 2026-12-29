@@ -1,0 +1,240 @@
+{
+  "seed": 2026,
+  "kg": {
+    "entities": 982,
+    "edges": 5700,
+    "relations": 14,
+    "entity_types": 9
+  },
+  "cal_size": 48,
+  "test_size": 452,
+  "training": {
+    "ga_history": [
+      {
+        "generation": 0,
+        "best_fitness": 0.5052,
+        "cal_hit1": 0.5417
+      },
+      {
+        "generation": 1,
+        "best_fitness": 0.5052,
+        "cal_hit1": 0.5417
+      },
+      {
+        "generation": 2,
+        "best_fitness": 0.5052,
+        "cal_hit1": 0.5417
+      },
+      {
+        "generation": 3,
+        "best_fitness": 0.5052,
+        "cal_hit1": 0.5417
+      },
+      {
+        "generation": 4,
+        "best_fitness": 0.526,
+        "cal_hit1": 0.5625
+      },
+      {
+        "generation": 5,
+        "best_fitness": 0.526,
+        "cal_hit1": 0.5625
+      },
+      {
+        "generation": 6,
+        "best_fitness": 0.526,
+        "cal_hit1": 0.5625
+      },
+      {
+        "generation": 7,
+        "best_fitness": 0.526,
+        "cal_hit1": 0.5625
+      },
+      {
+        "generation": 8,
+        "best_fitness": 0.526,
+        "cal_hit1": 0.5625
+      },
+      {
+        "generation": 9,
+        "best_fitness": 0.526,
+        "cal_hit1": 0.5625
+      },
+      {
+        "generation": 10,
+        "best_fitness": 0.526,
+        "cal_hit1": 0.5625
+      },
+      {
+        "generation": 11,
+        "best_fitness": 0.5469,
+        "cal_hit1": 0.5833
+      },
+      {
+        "generation": 12,
+        "best_fitness": 0.5469,
+        "cal_hit1": 0.5833
+      },
+      {
+        "generation": 13,
+        "best_fitness": 0.5469,
+        "cal_hit1": 0.5833
+      }
+    ],
+    "weights": [
+      0.5544,
+      0.8689,
+      0.3926,
+      1.9533,
+      1.1182
+    ],
+    "calibrator": {
+      "weights": [
+        -0.5997,
+        -0.7894,
+        0.228,
+        0.7344
+      ],
+      "bias": 0.0844,
+      "theta": 0.46,
+      "margin_tau": -1.0
+    },
+    "cal_size": 48
+  },
+  "weights": [
+    0.5544,
+    0.8689,
+    0.3926,
+    1.9533,
+    1.1182
+  ],
+  "config": {
+    "max_expansions": 160,
+    "sims": 48,
+    "max_depth": 3,
+    "ga_generations": 14,
+    "pop_size": 16
+  },
+  "metrics": {
+    "Greedy": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.3721,
+      "answer_precision": 0.2832,
+      "over_reject_rate": 0.0,
+      "hallucination_rate": 1.0,
+      "correct_reject_rate": 0.0,
+      "reliable_accuracy": 0.2832,
+      "avg_expansions": 9.4,
+      "avg_time_ms": 0.11
+    },
+    "Beam": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.4012,
+      "answer_precision": 0.3053,
+      "over_reject_rate": 0.0,
+      "hallucination_rate": 1.0,
+      "correct_reject_rate": 0.0,
+      "reliable_accuracy": 0.3053,
+      "avg_expansions": 24.5,
+      "avg_time_ms": 0.13
+    },
+    "A*": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.4593,
+      "answer_precision": 0.3496,
+      "over_reject_rate": 0.0,
+      "hallucination_rate": 1.0,
+      "correct_reject_rate": 0.0,
+      "reliable_accuracy": 0.3496,
+      "avg_expansions": 69.4,
+      "avg_time_ms": 0.21
+    },
+    "MCTS": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.2849,
+      "answer_precision": 0.2168,
+      "over_reject_rate": 0.0,
+      "hallucination_rate": 1.0,
+      "correct_reject_rate": 0.0,
+      "reliable_accuracy": 0.2168,
+      "avg_expansions": 91.2,
+      "avg_time_ms": 0.41
+    },
+    "Ours (完整框架)": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.4041,
+      "answer_precision": 0.6096,
+      "over_reject_rate": 0.439,
+      "hallucination_rate": 0.3241,
+      "correct_reject_rate": 0.6759,
+      "reliable_accuracy": 0.469,
+      "avg_expansions": 160.0,
+      "avg_time_ms": 0.58
+    },
+    "Ours w/o 遗传优化": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.0901,
+      "answer_precision": 0.5849,
+      "over_reject_rate": 0.8866,
+      "hallucination_rate": 0.1296,
+      "correct_reject_rate": 0.8704,
+      "reliable_accuracy": 0.2765,
+      "avg_expansions": 160.5,
+      "avg_time_ms": 0.61
+    },
+    "Ours w/o 语义引导": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.0756,
+      "answer_precision": 0.7222,
+      "over_reject_rate": 0.9244,
+      "hallucination_rate": 0.0926,
+      "correct_reject_rate": 0.9074,
+      "reliable_accuracy": 0.2743,
+      "avg_expansions": 157.5,
+      "avg_time_ms": 0.69
+    },
+    "Ours w/o 特征校准": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.2064,
+      "answer_precision": 0.5726,
+      "over_reject_rate": 0.7122,
+      "hallucination_rate": 0.2315,
+      "correct_reject_rate": 0.7685,
+      "reliable_accuracy": 0.3407,
+      "avg_expansions": 160.0,
+      "avg_time_ms": 0.62
+    },
+    "Ours w/o 对比检索": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.4041,
+      "answer_precision": 0.6096,
+      "over_reject_rate": 0.439,
+      "hallucination_rate": 0.3241,
+      "correct_reject_rate": 0.6759,
+      "reliable_accuracy": 0.469,
+      "avg_expansions": 160.0,
+      "avg_time_ms": 0.64
+    },
+    "Ours w/o MCTS": {
+      "n_answerable": 344,
+      "n_unanswerable": 108,
+      "hit@1": 0.375,
+      "answer_precision": 0.6293,
+      "over_reject_rate": 0.4826,
+      "hallucination_rate": 0.25,
+      "correct_reject_rate": 0.75,
+      "reliable_accuracy": 0.4646,
+      "avg_expansions": 69.4,
+      "avg_time_ms": 0.28
+    }
+  }
+}
